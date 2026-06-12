@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    background: #F7F8F9;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+#root {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.mobile-container {
+    width: 375px;
+    min-height: 100vh;
+    background: white;
+    position: relative;
+}
